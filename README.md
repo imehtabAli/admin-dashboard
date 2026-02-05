@@ -1,20 +1,93 @@
-<<<<<<< HEAD
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Admin Dashboard – React Project
 
-Currently, two official plugins are available:
+Admin dashboard built with React to demonstrate real-world frontend architecture, state management, API handling, and UI patterns.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project focuses on clarity, correctness, and realistic tradeoffs, not flashy demos.
 
-## React Compiler
+🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Authentication using DummyJSON
 
-## Expanding the ESLint configuration
+Protected routes and layouts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# admin-dashboard
->>>>>>> fbae2ced63e75fc349d43776a465c601e043d14c
+Users management (list, search, pagination, create, edit, delete)
+
+Optimistic UI updates
+
+User details view
+
+Dashboard with KPIs and charts
+
+Settings page with profile and logout
+
+Centralized API handling with Axios
+
+Clean, maintainable CSS (no inline styles)
+
+🧱 Tech Stack
+
+React
+
+React Router
+
+Redux Toolkit (auth only)
+
+Axios
+
+Recharts
+
+DummyJSON API
+
+Plain CSS
+
+🗂️ Project Structure
+src/
+├── api/            # Axios instance & interceptors
+├── components/     # Reusable UI components
+├── pages/          # Route-level pages
+├── store/          # Redux auth slice
+├── utils/          # Helpers (error handling, etc.)
+├── App.jsx
+├── App.css
+└── main.jsx
+
+🔐 Authentication Flow
+
+Login via DummyJSON
+
+Access token stored in localStorage
+
+Axios interceptor attaches token automatically
+
+Protected routes check auth state
+
+Logout clears token and state
+
+👥 Users Management
+
+Pagination & debounced search
+
+Create, edit, and delete users
+
+Optimistic updates for better UX
+
+Handles mock API limitations explicitly
+
+📊 Dashboard
+
+Derived statistics (not hardcoded)
+
+Line chart for user growth
+
+Clean KPI cards
+
+No inline styling
+
+⚙️ Settings
+
+Fetches authenticated user via /auth/me
+
+Displays username and email
+
+Logout action duplicated for UX
